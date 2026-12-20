@@ -1,3 +1,5 @@
+![Emmanuel Samuel — AI Automation, Web Development and Generative AI](assets/images/profile-banner.png)
+
 # Emmanuel Samuel
 ### AI Automation Engineer · Web Developer · Generative AI Creative
 
