@@ -5,7 +5,7 @@
 
 I build intelligent automation systems, premium digital experiences, and AI-powered creative solutions.
 
-I combine engineering, design, and artificial intelligence to create practical digital products that help businesses operate, grow, and stand out.
+My work brings together engineering, design, and artificial intelligence to help businesses improve operations, create better digital experiences, and communicate with impact.
 
 [Portfolio](https://oluwaseyisamuel.framer.website/#hero-section) · [LinkedIn](https://linkedin.com/in/samuelframes/) · [Email](mailto:Bricksnframe@gmail.com)
 
@@ -19,45 +19,45 @@ I combine engineering, design, and artificial intelligence to create practical d
 
 ### 🤖 AI Automation
 
-Intelligent workflows and AI-powered business systems.
+Business workflows and AI-powered operating systems.
 
-- AI Agents
-- n8n Workflows
-- CRM Automation
-- API Integrations
-- Lead Generation
+- n8n workflow architecture
+- AI agents and lead qualification
+- CRM and sales automation
+- API and webhook integrations
+- Follow-up and process automation
 
-[Explore Automation →](https://github.com/search?q=user%3Aemmanuel-devs+topic%3Aai-automation&type=repositories)
+[View automation projects](https://github.com/emmanuel-devs/ai-lead-qualification-crm-automation)
 
 </td>
 <td width="33%" valign="top">
 
 ### 🌐 Web Development
 
-Premium websites and digital experiences built for businesses.
+Responsive websites, web applications, and digital products.
 
-- Framer
-- WordPress
-- React / Next.js
-- E-commerce
-- Responsive Design
+- Framer websites and templates
+- WordPress and WooCommerce
+- React and Next.js applications
+- E-commerce experiences
+- Interaction and motion design
 
-[Explore Websites →](https://github.com/search?q=user%3Aemmanuel-devs+topic%3Aweb-development&type=repositories)
+[View web projects](https://github.com/emmanuel-devs?tab=repositories)
 
 </td>
 <td width="33%" valign="top">
 
-### 🎬 AI Video Production
+### 🎬 AI Video & Creative Production
 
-AI-powered visual storytelling and commercial content.
+Generative visuals and AI-assisted brand storytelling.
 
-- AI Commercials
-- Product Videos
-- Generative Video
-- Creative Direction
-- Prompt Engineering
+- AI-generated video
+- Product and brand commercials
+- Visual storytelling
+- Creative direction
+- Prompt design and iteration
 
-[Explore AI Video →](https://github.com/search?q=user%3Aemmanuel-devs+topic%3Aai-video-generation&type=repositories)
+[View creative work](https://www.youtube.com/@nightbornmelodies)
 
 </td>
 </tr>
@@ -65,15 +65,25 @@ AI-powered visual storytelling and commercial content.
 
 ---
 
-## Featured Projects
+## Selected Projects
 
-### 🤖 AI Automation
+### 🤖 AI Automation & Systems
 
 **[AI-Powered Lead Qualification & CRM Automation System](https://github.com/emmanuel-devs/ai-lead-qualification-crm-automation)**
 
-An n8n-based lead management system that validates incoming enquiries, uses AI to assess lead quality, updates CRM records, and coordinates follow-ups.
+An n8n portfolio demonstration for a digital agency. It validates website enquiries, detects returning leads, uses AI to assess lead quality, updates CRM records, routes sales notifications, and prepares follow-up email drafts for human review.
 
-**Stack:** n8n · OpenAI · Airtable · Slack · Gmail · APIs
+**Architecture:** n8n · OpenAI · Airtable · Slack · Gmail · Webhooks
+
+<sub>Portfolio demonstration using synthetic lead data and simulated external-service responses. It demonstrates system architecture and decision logic, not a fully live production deployment.</sub>
+
+**[RevenueOS AI](https://github.com/emmanuel-devs/RevenueOS-AI)**
+
+A multi-business AI growth and revenue operations platform in early development. The planned architecture connects advertising, AI-assisted customer conversations, CRM, sales operations, payments, and analytics.
+
+**Planned stack:** Next.js · Supabase · n8n · OpenAI · Meta APIs
+
+<sub>Current status: Phase 1 platform foundation. Planning and repository initialization; implementation tasks are not yet marked complete.</sub>
 
 ---
 
@@ -81,25 +91,39 @@ An n8n-based lead management system that validates incoming enquiries, uses AI t
 
 **[Plumbing Preview Studio](https://github.com/emmanuel-devs/plumbing-preview-studio)**
 
-A web-based project showcasing premium website design and development for plumbing businesses.
+A web application for creating and presenting tailored website previews for plumbing businesses.
+
+**Stack:** TanStack Start · React · TypeScript · Tailwind CSS
 
 **[UFO Music Group](https://github.com/emmanuel-devs/ufo-music-group)**
 
-A modern music label experience featuring immersive visuals, motion design, and interactive elements.
+An independent website concept for a music group, exploring an editorial music-culture direction with immersive visuals, motion design, and interactive elements.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS
+
+<sub>Speculative concept, not an official or commissioned brand website.</sub>
+
+**[FORME Hospitality Studio](https://github.com/emmanuel-devs/forme-hospitality-studio)**
+
+A multi-page hospitality interiors website concept featuring editorial layouts, service pages, project case studies, and interactive filtering.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Framer Motion
+
+<sub>Independent portfolio concept for a fictional studio.</sub>
 
 **[Maarque](https://maarque.framer.website/)**
 
-An editorial-style Framer template built for design agencies, creative studios, and freelancers.
+An editorial Framer template designed for creative agencies, studios, and independent freelancers.
 
-**Stack:** Framer · React · Next.js · Tailwind CSS · GSAP
+**Platform:** Framer CMS · Responsive layouts · Reusable design system
 
 ---
 
 ### 🎬 AI Video & Creative Production
 
-Exploring generative AI for product advertising, cinematic storytelling, and commercial video production.
+I explore generative AI for product advertising, cinematic storytelling, and music-led visual content. My process combines creative direction, prompt development, visual experimentation, and iterative production.
 
-My focus is on combining creative direction, visual storytelling, and AI video generation to produce compelling brand content.
+[Visit Nightborn Melodies on YouTube](https://www.youtube.com/@nightbornmelodies)
 
 ---
 
@@ -129,7 +153,6 @@ My focus is on combining creative direction, visual storytelling, and AI video g
 
 ## Let's Build Something
 
-I'm interested in collaborating with businesses, founders, agencies, and teams building with AI and modern web technologies.
+I'm interested in working with businesses, founders, agencies, and teams building with AI and modern web technologies.
 
 [Connect on LinkedIn](https://linkedin.com/in/samuelframes/) · [Send an Email](mailto:Bricksnframe@gmail.com)
-
